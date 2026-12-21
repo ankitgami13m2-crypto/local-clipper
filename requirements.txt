@@ -1,0 +1,7 @@
+# Lower bounds only. These exact combinations have NOT been tested together yet;
+# run `python scripts/selfcheck.py` after setup.
+PySide6>=6.7
+faster-whisper>=1.1.0
+ctranslate2>=4.5.0      # 4.5.0+ reported working on RTX 50 (Blackwell, sm_120) with CUDA 12.8
+yt-dlp
+pytest>=8               # only needed to run the test-suite
